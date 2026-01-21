@@ -1,0 +1,40 @@
+# Python
+*.pyc
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+dist/
+build/
+
+# 虚拟环境
+.venv/
+venv/
+ENV/
+env/
+
+# 上传临时文件
+uploads/
+# 排除临时CSV但保留模板
+*.csv
+!模板*.csv
+!示例*.csv
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# 日志
+*.log
+
+# 系统
+.DS_Store
+Thumbs.db
+
+# 临时文件
+temp/
+tmp/
